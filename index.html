@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>password toggle</title>
+    <style>
+        body{
+            background-color: rgb(136, 181, 146);
+            background-image: url();
+        }
+        .card{
+            width: 350px;
+            background-color: beige;
+            height: 150px;
+            text-align: center;
+            padding: 10px;
+            margin: 20px auto;
+            margin-top: 300px;
+            border-radius: 20px;
+        }
+        .a{
+            color: rgb(78, 78, 247);
+        }
+    </style>
+    
+</head>
+<body>
+    <div class="card">
+    <h2 class="a">Password toggle</h2>
+    
+    
+    <input type="password" id="password" placeholder="Enter the password" onkeyup="checkPassword()"> 
+    <button onclick="toggle()">show/hide</button>
+    <h3 id="message"></h3>
+     </div>
+    <script>
+        function toggle(){
+            let input=document.getElementById("pass");
+            if(input.type=="password"){
+                input.type="text";
+
+            }else{
+                input.type="password"
+            }
+        }
+    </script>
+</body>
+</html>
